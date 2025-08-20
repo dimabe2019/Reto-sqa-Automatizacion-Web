@@ -28,15 +28,6 @@ public class Agregar implements Task {
         return Instrumented.instanceOf(Agregar.class).withProperties(numero);
     }
 
- /*   private final int numero;
-
-    public Agregar(int numero) {
-        this.numero = numero;
-    } */
-
-   /* public static Agregar producto(int numero) {
-        return new Agregar(numero);
-    } */
 
     @Override
     public <T extends Actor> void performAs(T actor) {
@@ -50,7 +41,6 @@ public class Agregar implements Task {
                         Hover.over(IMAGEN_PRIMER_PROD),
                         WaitUntil.the(PRIMER_PRODUCTO, isVisible()).forNoMoreThan(5).seconds(),
                         Click.on(botonAgregarProducto(numero).resolveFor(actor)),
-                        //Click.on(PRIMER_PRODUCTO),
                         WaitUntil.the(BTN_SEGUIR_COMPRANDO, isVisible()).forNoMoreThan(5).seconds(),
                         Click.on(BTN_SEGUIR_COMPRANDO)
 
@@ -62,7 +52,6 @@ public class Agregar implements Task {
                         Hover.over(IMAGEN_SEGUNDO_PROD),
                         WaitUntil.the(SEGUNDO_PRODUCTO, isVisible()).forNoMoreThan(5).seconds(),
                         Click.on(botonAgregarProducto(numero).resolveFor(actor)),
-                        //Click.on(SEGUNDO_PRODUCTO)
                         Click.on(BTN_SEGUIR_COMPRANDO)
                         );
 

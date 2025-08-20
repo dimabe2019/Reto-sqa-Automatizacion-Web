@@ -39,6 +39,7 @@ public class AgregarProductStepDefinitions {
     public void agregaElSegundoProductoAlCarrito() {
         OnStage.theActorInTheSpotlight().attemptsTo(Agregar.producto(2));
     }
+
     @Then("debería ver ambos productos listados en el carrito")
     public void deberíaVerAmbosProductosListadosEnElCarrito() {
         OnStage.theActorInTheSpotlight().should(

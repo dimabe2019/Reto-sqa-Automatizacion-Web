@@ -1,6 +1,6 @@
 package com.floristeriamundoflor.utils;
 
-import net.serenitybdd.screenplay.Performable;
+
 import org.openqa.selenium.JavascriptExecutor;
 
 import static net.serenitybdd.core.Serenity.getDriver;

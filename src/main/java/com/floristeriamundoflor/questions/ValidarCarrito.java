@@ -17,7 +17,6 @@ public class ValidarCarrito {
                 List<String> productos = Target
                         .the("Nombres de los productos en el carrito")
                         .locatedBy("//div[@class='mcart-border']/ul[@class='cart_list product_list_widget ']/li/div/a[@class='product-name']")
-
                         .resolveAllFor(actor)
                         .stream()
                         .map(WebElementFacade::getText)
